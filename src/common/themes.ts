@@ -99,9 +99,9 @@ export const themes: Record<string, Theme> = {
     border_color: "e4e2e2",
   },
   transparent: {
-    title_color: "006AFF",
-    icon_color: "0579C3",
-    text_color: "417E87",
+    title_color: "308be5",
+    icon_color: "fc618d",
+    text_color: "948ae3",
     bg_color: "00000000",
     border_color: "e4e2e2",
   },
