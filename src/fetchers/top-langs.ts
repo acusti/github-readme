@@ -7,7 +7,7 @@ export interface LanguageData {
 const LANGS_QUERY = `
 query userLangs($login: String!) {
   user(login: $login) {
-    repositories(ownerAffiliations: OWNER, isFork: false, first: 100, orderBy: {direction: DESC, field: SIZE}) {
+    repositories(ownerAffiliations: OWNER, isFork: false, first: 100, orderBy: {direction: DESC, field: STARGAZERS}) {
       nodes {
         languages(first: 10, orderBy: {direction: DESC, field: SIZE}) {
           edges {
