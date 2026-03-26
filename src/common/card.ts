@@ -35,6 +35,7 @@ export function renderCard(body: string, opts: CardOptions): string {
   <style>
     .header { font: 600 18px system-ui, 'Segoe UI', Ubuntu, sans-serif; fill: #${theme.title_color}; animation: fadeIn 0.8s ease-in-out forwards; }
     .stat { font: 600 14px system-ui, 'Segoe UI', Ubuntu, sans-serif; fill: #${theme.text_color}; }
+    .stat.bold { fill: #${theme.title_color}; }
     .stat-value { font: 700 14px system-ui, 'Segoe UI', Ubuntu, sans-serif; fill: #${theme.title_color}; }
     .bold { font-weight: 700; }
     .icon { fill: #${theme.icon_color}; }
