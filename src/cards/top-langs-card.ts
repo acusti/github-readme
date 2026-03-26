@@ -81,7 +81,7 @@ function renderCompactLayout(langs: LanguageData[], theme: Theme, cardWidth: num
 
   return {
     body: `${bar}<g transform="translate(25, 48)">${labels.join("")}</g>`,
-    height: 70 + y + 30,
+    height: 70 + y + 45,
   };
 }
 

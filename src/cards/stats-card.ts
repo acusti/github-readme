@@ -27,7 +27,7 @@ function renderStatItem(
 ): string {
   const y = 12.5 + index * lineHeight;
   const iconSvg = showIcon
-    ? `<svg class="icon" viewBox="0 0 16 16" width="16" height="16" x="0" y="${y - 8}">${icon}</svg>`
+    ? `<svg class="icon" viewBox="0 0 16 16" width="16" height="16" x="0" y="${y - 12.75}">${icon}</svg>`
     : "";
   const textX = showIcon ? 25 : 0;
 
@@ -45,14 +45,14 @@ function renderRankCircle(rank: { level: string; percentile: number }, theme: Th
   const dashoffset = circumference - (progress / 100) * circumference;
 
   return `
-    <g transform="translate(400, 47.5)">
+    <g transform="translate(370, 65)">
       <circle cx="0" cy="0" r="40" fill="none" stroke="#${theme.border_color}" stroke-width="4" opacity="0.2"/>
       <circle cx="0" cy="0" r="40" fill="none" stroke="#${theme.icon_color}" stroke-width="6"
         stroke-dasharray="${circumference}" stroke-dashoffset="${dashoffset}"
         stroke-linecap="round" transform="rotate(-90)"
         style="animation: growIn 0.6s ease-in-out forwards;"/>
-      <text class="stat bold" x="0" y="-5" text-anchor="middle" fill="#${theme.text_color}" style="font-size: 24px;">${rank.level}</text>
-      <text class="stat" x="0" y="12" text-anchor="middle" fill="#${theme.text_color}" style="font-size: 10px; opacity: 0.7;">Top ${rank.percentile}%</text>
+      <text class="stat bold" x="0" y="-8" text-anchor="middle" dominant-baseline="central" fill="#${theme.text_color}" style="font-size: 43px;">${rank.level}</text>
+      <text class="stat" x="0" y="23" text-anchor="middle" fill="#${theme.text_color}" style="font-size: 11px;">Top ${rank.percentile}%</text>
     </g>`;
 }
 
@@ -84,7 +84,7 @@ export function renderStatsCard(stats: UserStats, options: StatsCardOptions): st
     .map((item, i) => renderStatItem(item.icon, item.label, item.value, i, show_icons, line_height, theme))
     .join("\n");
 
-  const height = Math.max(195, 45 + statItems.length * line_height + 25);
+  const height = Math.max(195, 45 + statItems.length * line_height + 45);
 
   const rankSection = hide_rank ? "" : renderRankCircle(stats.rank, theme);
 
@@ -95,7 +95,7 @@ export function renderStatsCard(stats: UserStats, options: StatsCardOptions): st
     ${rankSection}`;
 
   return renderCard(body, {
-    width: 495,
+    width: 440,
     height,
     title: `${stats.name}’s GitHub Stats`,
     theme,

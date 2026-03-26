@@ -13,7 +13,7 @@ export interface CardOptions {
 
 export function renderCard(body: string, opts: CardOptions): string {
   const {
-    width = 495,
+    width = 440,
     height = 195,
     title,
     theme,
