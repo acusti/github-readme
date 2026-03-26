@@ -79,7 +79,7 @@ export async function fetchStats(
     headers: {
       Authorization: `bearer ${token}`,
       "Content-Type": "application/json",
-      "User-Agent": "github-readme-stats-worker",
+      "User-Agent": "github-readme",
     },
     body: JSON.stringify({ query: STATS_QUERY, variables: { login: username } }),
   });
@@ -116,7 +116,7 @@ export async function fetchStats(
           headers: {
             Authorization: `bearer ${token}`,
             Accept: "application/vnd.github.cloak-preview+json",
-            "User-Agent": "github-readme-stats-worker",
+            "User-Agent": "github-readme",
           },
         },
       );

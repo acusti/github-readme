@@ -1,4 +1,4 @@
-# GitHub Readme Stats — Cloudflare Workers
+# GitHub Readme — Cloudflare Workers
 
 A self-hosted GitHub stats card generator deployed on Cloudflare Workers (free tier). Generates dynamic SVG cards showing your GitHub stats and most-used languages, designed to be embedded in your GitHub profile README.
 
@@ -24,7 +24,7 @@ bunx wrangler secret put GITHUB_TOKEN
 bunx wrangler deploy
 ```
 
-Your worker will be live at `https://github-readme-stats.<your-subdomain>.workers.dev`.
+Your worker will be live at `https://github-readme.<your-subdomain>.workers.dev`.
 
 ## Local development
 

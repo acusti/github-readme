@@ -1,4 +1,4 @@
-name = "github-readme-stats"
+name = "github-readme"
 main = "src/index.ts"
 compatibility_date = "2025-03-25"
 

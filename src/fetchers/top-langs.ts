@@ -34,7 +34,7 @@ export async function fetchTopLanguages(
     headers: {
       Authorization: `bearer ${token}`,
       "Content-Type": "application/json",
-      "User-Agent": "github-readme-stats-worker",
+      "User-Agent": "github-readme",
     },
     body: JSON.stringify({ query: LANGS_QUERY, variables: { login: username } }),
   });
