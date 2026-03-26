@@ -1,0 +1,6 @@
+name = "github-readme-stats"
+main = "src/index.ts"
+compatibility_date = "2025-03-25"
+
+# Set your GitHub PAT as a secret:
+#   wrangler secret put GITHUB_TOKEN
