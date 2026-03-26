@@ -8,7 +8,7 @@ Inspired by [github-readme-stats](https://github.com/anuraghazra/github-readme-s
 
 - [Bun](https://bun.sh) (used as package manager; Node/npm/yarn work too)
 - A [Cloudflare account](https://dash.cloudflare.com/sign-up) (free tier is fine)
-- A [GitHub Personal Access Token](https://github.com/settings/tokens) (classic PAT with no scopes for public data, or `read:user` for private contribution counts)
+- A [GitHub Personal Access Token (classic)](https://github.com/settings/tokens) — fine-grained tokens **don't support the GraphQL API** yet, so a classic PAT is required. Recommended scopes: `read:user` and `repo` (needed for private repo stats/languages)
 
 ## Setup
 
@@ -132,7 +132,7 @@ No database, no KV, no external services beyond the GitHub API.
 
 **Change caching:** The `svgResponse()` function in `src/index.ts` sets the `Cache-Control` max-age (default 14400s = 4 hours).
 
-**Rotate your PAT:** Run `bunx wrangler secret put GITHUB_TOKEN` and paste the new token. No redeploy needed.
+**Rotate your PAT:** Run `bunx wrangler secret put GITHUB_TOKEN` and paste the new token. No redeploy needed. Note: when creating your classic PAT, you can choose "No expiration" — the token is stored as an encrypted Cloudflare secret with read-only scopes, so the risk is minimal. If you prefer an expiring token, set a calendar reminder to rotate it before it expires or your cards will silently break.
 
 ## Limits
 
