@@ -97,7 +97,7 @@ export function renderStatsCard(stats: UserStats, options: StatsCardOptions): st
   return renderCard(body, {
     width: 495,
     height,
-    title: `${stats.name}'s GitHub Stats`,
+    title: `${stats.name}’s GitHub Stats`,
     theme,
     hide_border: options.hide_border,
     hide_title: options.hide_title,

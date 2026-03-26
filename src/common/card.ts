@@ -33,9 +33,9 @@ export function renderCard(body: string, opts: CardOptions): string {
   return `
 <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #${theme.title_color}; animation: fadeIn 0.8s ease-in-out forwards; }
-    .stat { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #${theme.text_color}; }
-    .stat-value { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #${theme.text_color}; }
+    .header { font: 600 18px system-ui, 'Segoe UI', Ubuntu, sans-serif; fill: #${theme.title_color}; animation: fadeIn 0.8s ease-in-out forwards; }
+    .stat { font: 600 14px system-ui, 'Segoe UI', Ubuntu, sans-serif; fill: #${theme.text_color}; }
+    .stat-value { font: 700 14px system-ui, 'Segoe UI', Ubuntu, sans-serif; fill: #${theme.title_color}; }
     .bold { font-weight: 700; }
     .icon { fill: #${theme.icon_color}; }
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
